@@ -34,6 +34,6 @@ public class Proyecto_Final {
         System.out.println("Cliente: " + nombre);
         System.out.println("Total compras: " + totalCompras);
         System.out.println("Promedio compras: " + promedioCompras);
-
+        System.out.println("Cálculo Finalizado");
     }
 }
